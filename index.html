@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do List App</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQisDTWUG6BuTShw591cRiTcJ0msIEJmsYuaQ&s">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>To-Do List</h1>
+
+  <!-- Add Item Section -->
+  <div id="add-item">
+    <input type="text" id="task-name" placeholder="Task name" />
+    <input type="date" id="task-date" />
+    <select id="task-priority">
+      <option value="high">High</option>
+      <option value="medium" selected>Medium</option>
+      <option value="low">Low</option>
+    </select>
+    <button id="add-btn">Add Item</button>
+  </div>
+
+  <h2>Today's Tasks</h2>
+  <div id="today-tasks"></div>
+
+  <h2>Future Tasks</h2>
+  <div id="future-tasks"></div>
+
+  <h2>Completed Tasks</h2>
+  <div id="completed-tasks"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

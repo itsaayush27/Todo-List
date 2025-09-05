@@ -1,0 +1,123 @@
+/* General Page Styles */
+body {
+  font-family: Arial, sans-serif;
+  background: black;
+  margin: 20px;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  font-size: 70px;
+  font-weight: bolder;
+}
+
+h2 {
+  margin-top: 30px;
+  color: wheat;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+
+/* Add Item Section */
+#add-item {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin: 30px 10px;
+}
+
+#add-item input,
+#add-item select,
+#add-item button {
+  padding: 12px 20px;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+#add-item button {
+  background: #007bff;
+  width: 200px;
+  color: white;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s;
+
+}
+
+
+#add-item button:hover {
+  background: #0056b3;
+}
+
+/* Task Section Styles */
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+#task-name{
+    width: 500px;
+    height: 25px;
+    font-size: 16px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.task span {
+  flex: 1;
+  margin-right: 10px;
+}
+
+/* Buttons inside task */
+.task button {
+  margin-left: 5px;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.task button:first-child {
+  background: #28a745;
+  color: white;
+}
+
+.task button:last-child {
+  background: #dc3545;
+  color: white;
+}
+
+.task button:hover {
+  opacity: 0.8;
+}
+
+/* Priority Colors */
+.task.high {
+  border-left: 6px solid #e74c3c; /* red */
+}
+
+.task.medium {
+  border-left: 6px solid #f39c12; /* orange */
+}
+
+.task.low {
+  border-left: 6px solid #2ecc71; /* green */
+}
+
+/* Completed Tasks */
+.task.completed {
+  text-decoration: line-through;
+  background: #e0e0e0;
+  color: #666;
+  padding: 30px;
+}
